@@ -15,7 +15,10 @@
    "وضع ليلي"
   ],
   "download": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk",
-  "status": "available"
+  "status": "available",
+  "versionCode": 195,
+  "versionName": "2.0-r195",
+  "apkUrl": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk"
  },
  {
   "id": "aido",
@@ -32,7 +35,10 @@
    "يعمل بدون إنترنت"
   ],
   "download": "https://gofile.io/d/bxH2YV2v",
-  "status": "available"
+  "status": "available",
+  "versionCode": 0,
+  "versionName": "r7",
+  "apkUrl": "https://gofile.io/d/bxH2YV2v"
  },
  {
   "id": "alsfa",
@@ -49,7 +55,10 @@
    "تقارير"
   ],
   "download": "",
-  "status": "soon"
+  "status": "soon",
+  "versionCode": 0,
+  "versionName": "",
+  "apkUrl": ""
  },
  {
   "id": "maaradi",
@@ -65,6 +74,9 @@
    "تحويل فيديو إلى MP3"
   ],
   "download": "https://gofile.io/d/Ec1pIWxx",
-  "status": "available"
+  "status": "available",
+  "versionCode": 0,
+  "versionName": "",
+  "apkUrl": "https://gofile.io/d/Ec1pIWxx"
  }
 ]

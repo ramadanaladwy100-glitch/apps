@@ -32,11 +32,11 @@
   "features": [
    "تسجيل صوت",
    "تنقية الضوضاء",
-   "يعمل بدون إنترنت"
+   "التسجيل والتعديل من غير إنترنت"
   ],
   "download": "https://gofile.io/d/bxH2YV2v",
   "status": "available",
-  "versionCode": 0,
+  "versionCode": 7,
   "versionName": "r7",
   "apkUrl": "https://gofile.io/d/bxH2YV2v"
  },

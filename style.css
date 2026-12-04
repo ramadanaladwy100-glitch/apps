@@ -14,3 +14,7 @@ ul{padding-inline-start:18px;font-size:13.5px;color:#4a544e}
 .btn{margin-top:auto;display:block;text-align:center;padding:11px;border-radius:12px;background:#14382a;color:#fff;text-decoration:none;font-weight:600}
 .btn.off{background:#d9d6cc;color:#6a746d;pointer-events:none}
 footer{text-align:center;color:#6a746d;font-size:13px;padding:20px}
+.search{display:flex;gap:8px;margin-bottom:14px}
+.search input{flex:1;padding:13px 16px;border:0;border-radius:14px;font-size:16px;box-shadow:0 2px 10px #0001;font-family:inherit;background:#fff;color:inherit}
+.search button{width:48px;border:0;border-radius:14px;background:#fff;box-shadow:0 2px 10px #0001;font-size:16px;cursor:pointer}
+#empty{text-align:center;color:#6a746d;padding:20px}

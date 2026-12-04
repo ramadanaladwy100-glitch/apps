@@ -6,7 +6,7 @@
   "icon": "📖",
   "color": "#1f7a4d",
   "version": "2.0",
-  "size": "38 ميجا",
+  "size": "38.2 ميجا",
   "desc": "مصحف بالصفحات مع تلاوة بأصوات قرّاء، بحث بالكلمة، مواقيت الصلاة والأذان بأصوات متعددة مع إمكانية أذان مخصص بصوتك، أذكار، سبحة، مكتبة كتب إسلامية، ووضع ليلي. مجاني وبدون إعلانات.",
   "features": [
    "مصحف بالصفحات مع التلاوة والبحث",
@@ -16,7 +16,7 @@
   ],
   "download": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk",
   "status": "available",
-  "versionCode": 221,
+  "versionCode": 233,
   "versionName": "2.0",
   "apkUrl": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk"
  },

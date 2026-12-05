@@ -100,5 +100,27 @@
   "download": "https://gofile.io/d/z5A4VstT",
   "apkUrl": "https://gofile.io/d/z5A4VstT",
   "iconUrl": "icons/cartoon-voice.png"
+ },
+ {
+  "id": "python-zero",
+  "name": "بايثون من الصفر",
+  "tag": "تعلّم البرمجة بالعربي",
+  "icon": "🐍",
+  "color": "#0f1b33",
+  "iconUrl": "icons/python-zero.png",
+  "desc": "اتعلم بايثون من الصفر بالعربي وجرّب الكود بنفسك بدون إنترنت",
+  "features": [
+   "37 درس في 10 وحدات من الصفر لحد مشاريع صغيرة",
+   "عدّل أي مثال وشغّله جوه التطبيق وشوف النتيجة",
+   "تمارين واختبارات وتقدم محفوظ، من غير إنترنت ولا إعلانات"
+  ],
+  "version": "1.0",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "size": "6.4 ميجا",
+  "package": "app.ramadan.pyzero",
+  "status": "available",
+  "download": "https://gofile.io/d/St3zLE6M",
+  "apkUrl": "https://gofile.io/d/St3zLE6M"
  }
 ]

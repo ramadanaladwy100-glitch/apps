@@ -1,127 +1,127 @@
 [
- {
-  "id": "tarteeli",
-  "name": "ترتيلي",
-  "tag": "قرآن · أذان · أذكار",
-  "icon": "📖",
-  "color": "#1f7a4d",
-  "version": "2.0",
-  "size": "38.2 ميجا",
-  "desc": "مصحف بالصفحات مع تلاوة بأصوات قرّاء، بحث بالكلمة، مواقيت الصلاة والأذان بأصوات متعددة مع إمكانية أذان مخصص بصوتك، أذكار، سبحة، مكتبة كتب إسلامية، ووضع ليلي. مجاني وبدون إعلانات.",
-  "features": [
-   "مصحف بالصفحات مع التلاوة والبحث",
-   "أذان بعدة أصوات + أذان مخصص",
-   "أذكار وسبحة وتتبع الصلاة",
-   "مكتبة كتب إسلامية ووضع ليلي"
-  ],
-  "download": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk",
-  "status": "available",
-  "versionCode": 237,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk"
- },
- {
-  "id": "aido",
-  "name": "المسجل (Aido)",
-  "tag": "تسجيل صوت · تنقية",
-  "icon": "🎙️",
-  "color": "#b4412f",
-  "version": "r7",
-  "size": "16 ميجا",
-  "desc": "تطبيق تسجيل صوت مع تنقية قوية للضوضاء تشتغل على الموبايل.",
-  "features": [
-   "تسجيل صوت",
-   "تنقية الضوضاء",
-   "التسجيل والتعديل من غير إنترنت"
-  ],
-  "download": "https://gofile.io/d/bxH2YV2v",
-  "status": "available",
-  "versionCode": 7,
-  "versionName": "r7",
-  "apkUrl": "https://gofile.io/d/bxH2YV2v"
- },
- {
-  "id": "alsfa",
-  "name": "الصفا والإيمان",
-  "tag": "إدارة محل جملة",
-  "icon": "🧾",
-  "color": "#2f5fb4",
-  "version": "1.0-r8",
-  "size": "16.0 ميجا",
-  "desc": "تطبيق لإدارة محل جملة: العملاء والديون والمصروفات والمخزون والفواتير والتقارير.",
-  "features": [
-   "عملاء وديون",
-   "مخزون وفواتير",
-   "تقارير",
-   "بحث عربي سريع في الأصناف والعملاء والفواتير"
-  ],
-  "download": "https://ramadanaladwy100-glitch.github.io/apps/apk/alsfa-1.0-r8.apk",
-  "status": "available",
-  "versionCode": 8,
-  "versionName": "1.0-r8",
-  "apkUrl": "https://ramadanaladwy100-glitch.github.io/apps/apk/alsfa-1.0-r8.apk"
- },
- {
-  "id": "maaradi",
-  "name": "معرضي",
-  "tag": "صور · تحويل فيديو إلى MP3",
-  "icon": "🖼️",
-  "color": "#8a4fb4",
-  "version": "1.0-r3",
-  "size": "",
-  "desc": "معرض لصور الموبايل بالألبومات وعرض كبير، مع تحويل الفيديو إلى MP3 بدون إنترنت.",
-  "features": [
-   "ألبومات وعرض كبير",
-   "تحويل فيديو إلى MP3"
-  ],
-  "download": "https://gofile.io/d/MsbonUeX",
-  "status": "available",
-  "versionCode": 3,
-  "versionName": "1.0-r3",
-  "apkUrl": "https://gofile.io/d/MsbonUeX"
- },
- {
-  "id": "cartoon-voice",
-  "name": "Aladwy Aido",
-  "tag": "نص إلى صوت كرتون",
-  "icon": "🗣️",
-  "color": "#d98a1f",
-  "version": "1.3",
-  "versionName": "1.3",
-  "versionCode": 4,
-  "size": "16 ميجا",
-  "desc": "تطبيق يحوّل النص المكتوب لصوت كرتون باللهجة المصرية، مع بدائل لما حصة الأصوات تخلص. محتاج إنترنت عشان أصوات الكرتون.",
-  "features": [
-   "تحويل النص لصوت كرتون بالمصري",
-   "بدائل لما حصة الأصوات تخلص",
-   "محتاج إنترنت"
-  ],
-  "package": "com.aistudio.masrytts.kqxwrm",
-  "status": "available",
-  "download": "https://gofile.io/d/z5A4VstT",
-  "apkUrl": "https://gofile.io/d/z5A4VstT",
-  "iconUrl": "icons/cartoon-voice.png"
- },
- {
-  "id": "python-zero",
-  "name": "بايثون من الصفر",
-  "tag": "تعلّم البرمجة بالعربي",
-  "icon": "🐍",
-  "color": "#0f1b33",
-  "iconUrl": "icons/python-zero.png",
-  "desc": "اتعلم بايثون من الصفر بالعربي وجرّب الكود بنفسك بدون إنترنت",
-  "features": [
-   "37 درس في 10 وحدات من الصفر لحد مشاريع صغيرة",
-   "عدّل أي مثال وشغّله جوه التطبيق وشوف النتيجة",
-   "تمارين واختبارات وتقدم محفوظ، من غير إنترنت ولا إعلانات"
-  ],
-  "version": "1.0",
-  "versionName": "1.0",
-  "versionCode": 1,
-  "size": "6.4 ميجا",
-  "package": "app.ramadan.pyzero",
-  "status": "available",
-  "download": "https://gofile.io/d/St3zLE6M",
-  "apkUrl": "https://gofile.io/d/St3zLE6M"
- }
+  {
+    "id": "tarteeli",
+    "name": "ترتيلي",
+    "tag": "قرآن · أذان · أذكار",
+    "icon": "📖",
+    "color": "#1f7a4d",
+    "version": "2.0",
+    "size": "38.2 ميجا",
+    "desc": "مصحف بالصفحات مع تلاوة بأصوات قرّاء، بحث بالكلمة، مواقيت الصلاة والأذان بأصوات متعددة مع إمكانية أذان مخصص بصوتك، أذكار، سبحة، مكتبة كتب إسلامية، ووضع ليلي. مجاني وبدون إعلانات.",
+    "features": [
+      "مصحف بالصفحات مع التلاوة والبحث",
+      "أذان بعدة أصوات + أذان مخصص",
+      "أذكار وسبحة وتتبع الصلاة",
+      "مكتبة كتب إسلامية ووضع ليلي"
+    ],
+    "download": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk",
+    "status": "available",
+    "versionCode": 239,
+    "versionName": "2.0",
+    "apkUrl": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk"
+  },
+  {
+    "id": "aido",
+    "name": "المسجل (Aido)",
+    "tag": "تسجيل صوت · تنقية",
+    "icon": "🎙️",
+    "color": "#b4412f",
+    "version": "r7",
+    "size": "16 ميجا",
+    "desc": "تطبيق تسجيل صوت مع تنقية قوية للضوضاء تشتغل على الموبايل.",
+    "features": [
+      "تسجيل صوت",
+      "تنقية الضوضاء",
+      "التسجيل والتعديل من غير إنترنت"
+    ],
+    "download": "https://gofile.io/d/bxH2YV2v",
+    "status": "available",
+    "versionCode": 7,
+    "versionName": "r7",
+    "apkUrl": "https://gofile.io/d/bxH2YV2v"
+  },
+  {
+    "id": "alsfa",
+    "name": "الصفا والإيمان",
+    "tag": "إدارة محل جملة",
+    "icon": "🧾",
+    "color": "#2f5fb4",
+    "version": "1.0-r8",
+    "size": "16.0 ميجا",
+    "desc": "تطبيق لإدارة محل جملة: العملاء والديون والمصروفات والمخزون والفواتير والتقارير.",
+    "features": [
+      "عملاء وديون",
+      "مخزون وفواتير",
+      "تقارير",
+      "بحث عربي سريع في الأصناف والعملاء والفواتير"
+    ],
+    "download": "https://ramadanaladwy100-glitch.github.io/apps/apk/alsfa-1.0-r8.apk",
+    "status": "available",
+    "versionCode": 8,
+    "versionName": "1.0-r8",
+    "apkUrl": "https://ramadanaladwy100-glitch.github.io/apps/apk/alsfa-1.0-r8.apk"
+  },
+  {
+    "id": "maaradi",
+    "name": "معرضي",
+    "tag": "صور · تحويل فيديو إلى MP3",
+    "icon": "🖼️",
+    "color": "#8a4fb4",
+    "version": "1.0-r3",
+    "size": "",
+    "desc": "معرض لصور الموبايل بالألبومات وعرض كبير، مع تحويل الفيديو إلى MP3 بدون إنترنت.",
+    "features": [
+      "ألبومات وعرض كبير",
+      "تحويل فيديو إلى MP3"
+    ],
+    "download": "https://gofile.io/d/MsbonUeX",
+    "status": "available",
+    "versionCode": 3,
+    "versionName": "1.0-r3",
+    "apkUrl": "https://gofile.io/d/MsbonUeX"
+  },
+  {
+    "id": "cartoon-voice",
+    "name": "Aladwy Aido",
+    "tag": "نص إلى صوت كرتون",
+    "icon": "🗣️",
+    "color": "#d98a1f",
+    "version": "1.3",
+    "versionName": "1.3",
+    "versionCode": 4,
+    "size": "16 ميجا",
+    "desc": "تطبيق يحوّل النص المكتوب لصوت كرتون باللهجة المصرية، مع بدائل لما حصة الأصوات تخلص. محتاج إنترنت عشان أصوات الكرتون.",
+    "features": [
+      "تحويل النص لصوت كرتون بالمصري",
+      "بدائل لما حصة الأصوات تخلص",
+      "محتاج إنترنت"
+    ],
+    "package": "com.aistudio.masrytts.kqxwrm",
+    "status": "available",
+    "download": "https://gofile.io/d/z5A4VstT",
+    "apkUrl": "https://gofile.io/d/z5A4VstT",
+    "iconUrl": "icons/cartoon-voice.png"
+  },
+  {
+    "id": "python-zero",
+    "name": "بايثون من الصفر",
+    "tag": "تعلّم البرمجة بالعربي",
+    "icon": "🐍",
+    "color": "#0f1b33",
+    "iconUrl": "icons/python-zero.png",
+    "desc": "اتعلم بايثون من الصفر بالعربي وجرّب الكود بنفسك بدون إنترنت",
+    "features": [
+      "37 درس في 10 وحدات من الصفر لحد مشاريع صغيرة",
+      "عدّل أي مثال وشغّله جوه التطبيق وشوف النتيجة",
+      "تمارين واختبارات وتقدم محفوظ، من غير إنترنت ولا إعلانات"
+    ],
+    "version": "1.0",
+    "versionName": "1.0",
+    "versionCode": 1,
+    "size": "6.4 ميجا",
+    "package": "app.ramadan.pyzero",
+    "status": "available",
+    "download": "https://gofile.io/d/St3zLE6M",
+    "apkUrl": "https://gofile.io/d/St3zLE6M"
+  }
 ]

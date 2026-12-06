@@ -46,19 +46,20 @@
   "tag": "إدارة محل جملة",
   "icon": "🧾",
   "color": "#2f5fb4",
-  "version": "r7",
-  "size": "",
+  "version": "1.0-r8",
+  "size": "16.0 ميجا",
   "desc": "تطبيق لإدارة محل جملة: العملاء والديون والمصروفات والمخزون والفواتير والتقارير.",
   "features": [
    "عملاء وديون",
    "مخزون وفواتير",
-   "تقارير"
+   "تقارير",
+   "بحث عربي سريع في الأصناف والعملاء والفواتير"
   ],
-  "download": "",
-  "status": "soon",
-  "versionCode": 0,
-  "versionName": "",
-  "apkUrl": ""
+  "download": "https://ramadanaladwy100-glitch.github.io/apps/apk/alsfa-1.0-r8.apk",
+  "status": "available",
+  "versionCode": 8,
+  "versionName": "1.0-r8",
+  "apkUrl": "https://ramadanaladwy100-glitch.github.io/apps/apk/alsfa-1.0-r8.apk"
  },
  {
   "id": "maaradi",

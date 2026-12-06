@@ -9,15 +9,15 @@
     "size": "38.8 ميجا",
     "desc": "مصحف بالصفحات مع تلاوة بأصوات قرّاء، بحث بالكلمة، مواقيت الصلاة والأذان بأصوات متعددة مع إمكانية أذان مخصص بصوتك، أذكار، سبحة، مكتبة كتب إسلامية، ووضع ليلي. مجاني وبدون إعلانات.",
     "features": [
+      "زرار التفسير في المصحف + تكبير الصفحة وحجم الخط",
       "المختصر في التفسير + التفسير الميسّر",
       "ثلاث أشكال للتطبيق: زمردي وأخضر وعثماني",
-      "محاضرات وخطب بروابط رسمية",
       "موعد الصلاة على النبي مثبّت + عد تنازلي وكاشف تنبيهات فاتت",
       "مصحف بالصفحات مع التلاوة والبحث"
     ],
     "download": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk",
     "status": "available",
-    "versionCode": 251,
+    "versionCode": 255,
     "versionName": "2.0",
     "apkUrl": "https://github.com/ramadanaladwy100-glitch/tarteeli-downloads/releases/latest/download/Tarteeli.apk"
   },

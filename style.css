@@ -21,3 +21,30 @@ footer{text-align:center;color:#6a746d;font-size:13px;padding:20px}
 .ic{overflow:hidden;flex:none}.ic img{width:100%;height:100%;object-fit:cover;display:block}
 
 #back{margin:0 0 12px;padding-top:26px}#back a{color:#14382a;font-weight:600;text-decoration:none}
+
+/* ---- التقييم والآراء ---- */
+.rv{margin-top:10px;border-top:1px solid #eceae3;padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.rv-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:#4a544e}
+.rv-line b{font-size:14px;color:#1d2420}
+.stars{color:#d9a520;letter-spacing:1px;font-size:14px}
+.rv-n{color:#6a746d;font-size:12.5px}
+.rv-act{display:flex;gap:8px}
+.rv-open,.rv-show{font-family:inherit;font-size:13.5px;font-weight:600;border:0;border-radius:11px;padding:9px 12px;cursor:pointer}
+.rv-open{flex:1;background:#eef3ee;color:#14382a}
+.rv-show{background:#fff;color:#14382a;border:1px solid #cfd8cf}
+.cmts{display:flex;flex-direction:column;gap:10px;margin-top:2px}
+.cmt{background:#f8f7f2;border-radius:12px;padding:9px 11px}
+.cmt-h{display:flex;align-items:center;gap:7px;font-size:12.5px;color:#1d2420;margin-bottom:3px;flex-wrap:wrap}
+.cmt-d{color:#8a938c;font-size:11.5px;margin-inline-start:auto}
+.cmt p{font-size:13.5px;color:#39423d;white-space:pre-wrap;word-break:break-word}
+.cmt-more{font-size:12.5px;color:#6a746d;text-align:center}
+body.lock{overflow:hidden}
+.sheet{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.sheet-bg{position:absolute;inset:0;background:#0008}
+.sheet-panel{position:relative;background:#fff;width:100%;max-width:540px;height:92vh;max-height:92vh;border-radius:20px 20px 0 0;display:flex;flex-direction:column;padding:8px 12px 12px;box-shadow:0 -6px 24px #0003}
+.sheet-head{display:flex;align-items:center;gap:8px;padding:2px 2px 8px}
+.sheet-head h3{font-size:17px;flex:1}
+#sheet-close{border:0;background:#f1f0ea;width:34px;height:34px;border-radius:50%;font-size:15px;cursor:pointer;color:#1d2420}
+#sheet-frame{flex:1;width:100%;border:0;border-radius:12px;background:#fff}
+.sheet-ext{display:block;text-align:center;font-size:13px;font-weight:600;color:#14382a;text-decoration:none;padding-top:9px}
